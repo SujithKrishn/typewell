@@ -26,7 +26,7 @@ The same actions are in the tray / menu bar menu. Ctrl+Z in the target app undoe
 
 The model is searched in `$TYPEWELL_MODEL`, next to the exe, `models\`, and `%USERPROFILE%\.typewell`.
 
-Windows is untested so far. If Ctrl+Alt+letter clashes with AltGr on your keyboard layout, the hotkeys in `src/main.rs` can be changed.
+Full Windows guide: [WINDOWS.md](WINDOWS.md). Windows is untested so far. If Ctrl+Alt+letter clashes with AltGr on your keyboard layout, the hotkeys in `src/main.rs` can be changed.
 
 ## macOS build
 
