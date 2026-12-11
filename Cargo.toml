@@ -1,0 +1,25 @@
+[package]
+name = "typewell"
+version = "0.1.0"
+edition = "2021"
+description = "System-wide fix/rephrase of selected text using a small local open-source LLM"
+
+[dependencies]
+tao = "0.30"
+tray-icon = "0.19"
+global-hotkey = "0.6"
+arboard = "3"
+llama-cpp-2 = "0.1"
+anyhow = "1"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+core-graphics = "0.24"
+core-foundation = "0.10"
+
+[target.'cfg(not(target_os = "macos"))'.dependencies]
+enigo = "0.3"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
